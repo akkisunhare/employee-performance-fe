@@ -148,8 +148,7 @@ export default function App() {
                 element={
                   <ProtectedRoute>
                   <Layout>
-                    {/* <Settings />
-                     */}
+                    {/* <Settings /> */}
                      <QuarterSettings /> 
                   </Layout>
                 </ProtectedRoute>
