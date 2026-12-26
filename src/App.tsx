@@ -19,7 +19,6 @@ import Signup from "./pages/Signup";
 import QuarterSettings from "./pages/QuarterSettings";
 import AppFooter from "./components/AppFooter";
 import { SelectedUserQuarterProvider } from "@/contexts/SelectedUserQuarterContext";
-// import Dashboard from "./pages/Dashboard";
 import DashboardNew from "./pages/DashboardNew";
 
 const Layout = ({ children }: { children: React.ReactNode }) => {
